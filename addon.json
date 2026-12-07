@@ -24,5 +24,6 @@
       "hmac_key"
     ]
   },
-  "settings": []
+  "settings": [],
+  "maturity": "mock"
 }
